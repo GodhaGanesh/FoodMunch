@@ -1,0 +1,541 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #000000;
+}
+.food-munch-logo {
+    width: 80px;
+    height: 70px;
+}
+
+.navbar{
+    background-color: #ffffff2b;
+    backdrop-filter: blur(10px);
+    width: 80%;
+    margin: auto;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.navbar-nav{
+    display: flex;
+    gap: 10px;
+    z-index: 1;
+}
+
+#navItem1, #navItem2, #navItem3, #navItem4 {
+    color: #fff;
+    font-family: "Roboto";
+    background-color: orangered;
+    border-radius: 8px;
+}
+
+body {
+    background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDVub2ptZXlqYjM4MW0ybGh0aWJpYmN6MnJpZ2xyZGtuYm16OW8xMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/VBH3pNu4HwuT9iuDfA/giphy.gif") !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+.banner-section-bg-container{
+    height: 100vh;
+}
+
+.ban-head {
+    color: transparent;
+    -webkit-text-stroke: 2px rgb(255, 255, 255);
+    font-family: "Bungee", sans-serif;
+    font-size: 70px;
+    font-weight: 300;
+}
+
+.banner-caption {
+    color: #f5f7fa;
+    font-family: "Monofett", monospace;
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.custom-button {
+    color: white;
+    background-image: linear-gradient(#d0b200, #a58d00);
+    width: 130px;
+    height: 45px;
+    border-width: 0;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.custom-outline-button {
+    color: #d0b200;
+    background-color: transparent;
+    width: 130px;
+    height: 45px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #d0b200;
+    border-radius: 8px;
+}
+
+.wcu-section {
+    background: #2A7B9B;
+    background: linear-gradient(181deg, rgba(42, 123, 155, 0) 0%, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 1) 100%);
+}
+
+.wcu-section-heading {
+    color: orange;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.wcu-section-description {
+    color: #6f6f6f;
+    font-family: "Roboto";
+    font-size: 16px;
+}
+
+.wcu-card {
+    text-align: center;
+    background-color: #ffa50096;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #e5eaf4;
+    border-radius: 16px;
+}
+
+.wcu-card-image {
+    width: 87px;
+    height: 90px;
+}
+
+.wcu-card-title {
+    color: #fff;
+    font-family: "Roboto";
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.wcu-card-description {
+    color: rgba(255, 255, 255, 0.523);
+    font-family: "Roboto";
+    font-size: 16px;
+}
+
+.offers {
+    color: #fff;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.explore-menu-section {
+    background-color: rgb(0, 0, 0);
+}
+
+.menu-section-heading {
+    color: orange;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.menu-item-image {
+    border-radius: 16px;
+}
+
+.menu-card-title {
+    color: #fff;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 500;
+    margin-top: 24px;
+}
+
+.menu-item-link {
+    color: #fff;
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.menu-item-card {
+    border-radius: 16px;
+}
+
+.healthy-food-section {
+    background-color: black;
+}
+
+.healthy-food-section-img {
+    width: 270px;
+}
+
+.healthy-food-section-heading {
+    color: orange;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.healthy-food-section-description {
+    color: #fff;
+    font-family: "Roboto";
+    font-size: 16px;
+}
+
+.delivery-and-payment-section {
+    background: #000;
+}
+
+.delivery-and-payment-section-img {
+    width: 270px;
+}
+
+.delivery-and-payment-section-heading {
+    color: darkorange;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.delivery-and-payment-section-description {
+    color: #fff;
+    font-family: "Roboto";
+    font-size: 16px;
+}
+
+.payment-card-img {
+    width: 50px;
+    height: 50px;
+    margin-right: 28px;
+}
+
+.thanking-customers-section {
+    background-color: black;
+}
+
+.thanking-customers-section-heading {
+    color: darkorange;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.thanking-customers-section-description {
+    color: white;
+    font-family: "Roboto";
+    font-size: 16px;
+}
+
+.thanking-customers-section-img {
+    width: 270px;
+    margin-bottom: 20px;
+}
+
+.thanking-customers-section-modal-title {
+    color: #d0b200;
+    font-weight: 800;
+}
+
+.follow-us-section {
+    background: #0D2436;
+    background: linear-gradient(0deg, rgba(13, 36, 54, 1) 54%, rgba(0, 0, 0, 1) 87%);
+}
+
+.follow-us-section-heading {
+    text-align: center;
+    color: darkorange;
+    font-family: "Roboto";
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.follow-us-icon-container {
+    background-color: #faf7e8;
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    margin: 15px;
+    padding-top: 22px;
+    padding-bottom: 14px;
+    padding-right: 16px;
+    padding-left: 22px;
+}
+
+.icon {
+    color: #d0b200;
+    font-size: 35px;
+}
+
+.footer-section {
+    background-color: #0d2436;
+}
+
+.footer-section-mail-id {
+    color: #959ead;
+    font-family: "Roboto";
+    font-weight: bold;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.footer-section-address {
+    color: #959ead;
+    font-family: "Roboto";
+    font-size: 14px;
+}
+body {
+    background-image: url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* GLASS EFFECT CARDS */
+.item-card {
+    background: rgba(255,255,255,0.9);
+    padding: 15px;
+    border-radius: 15px;
+    margin: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+/* FOOD MUNCH GOLD BUTTON */
+.btn-gold {
+    background: linear-gradient(#d0b200,#a58d00);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+}
+body {
+    font-family: Roboto;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to right, #fff8e1, #fff);
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    color: #d0b200;
+    margin-top: 20px;
+}
+
+/* LINKS */
+.cart-link, .back-link {
+    display: block;
+    text-align: center;
+    margin: 10px;
+    color: #a58d00;
+    font-weight: bold;
+}
+
+/* GRID */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* FOOD CARD */
+.card {
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    width: 220px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* IMAGE */
+.food-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* BUTTON */
+.btn {
+    background: linear-gradient(#d0b200, #a58d00);
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* CART ITEM */
+.cart-item {
+    background: white;
+    margin: 10px auto;
+    width: 60%;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* ORDER BUTTON */
+.order-btn {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+body {
+    font-family: Arial;
+    background: #f9fbfe;
+}
+
+.title {
+    text-align: center;
+    color: #d0b200;
+}
+
+.menu-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #ddd;
+    text-align: center;
+}
+
+.card button {
+    background: #d0b200;
+    color: white;
+    border: none;
+    padding: 8px;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+.cart-item {
+    background: white;
+    padding: 10px;
+    margin: 10px;
+}
+
+.order-btn {
+    background: green;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+/* GLOW EFFECT */
+.glow:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 20px gold;
+    cursor: pointer;
+}
+
+/* CART COUNT */
+.cart-count {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    margin: 10% auto;
+    width: 300px;
+    text-align: center;
+    border-radius: 10px;
+}
+.nav-logout {
+    color: #d9534f;
+    font-weight: bold;
+    margin-left: 10px;
+    text-decoration: none;
+    border: 1px solid #d9534f;
+    padding: 5px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.nav-logout:hover {
+    background: #d9534f;
+    color: white;
+}
+.close {
+    float: right;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* Modernized UI additions */
+.header-nav { display:flex; align-items:center; justify-content:space-between; padding:12px 20px; background:linear-gradient(180deg,#ffffff, #fff); border-bottom:1px solid #f0f0f0; }
+.food-munch-logo { width:56px; height:56px; border-radius:10px; object-fit:cover; margin-right:12px; box-shadow:0 6px 18px rgba(0,0,0,0.08); }
+.nav-center { display:flex; align-items:center; gap:14px; }
+.nav-actions .home-btn, .cart-btn { padding:8px 14px; border-radius:10px; box-shadow: 0 6px 20px rgba(0,0,0,0.06); border: none; }
+.menu-item-card { background-color: rgba(255, 166, 0, 0.455); border-radius:14px; transition: transform .28s cubic-bezier(.2,.8,.2,1), box-shadow .28s; overflow:hidden; }
+.menu-item-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.12); }
+.item-card { background: linear-gradient(180deg,#ffffff,#fff); border-radius:14px; }
+.banner-heading { font-family: 'Roboto', sans-serif; font-weight:700; font-size:30px; color:#183b56; }
+.btn { padding:10px 14px; border-radius:10px; }
+.order-btn { background:linear-gradient(90deg,#ff8a00,#ff5e62); border:none; color:white; padding:12px 20px; box-shadow:0 10px 30px rgba(255,94,98,0.12); }
+
+/* Responsive tweaks */
+@media (max-width:768px){
+   .nav-center { display:none; }
+   .menu-item-image { height:160px; }
+}
+
+/* ADDITIONAL STYLES: animations, improved colors */
+:root{
+  --brand-1: #ff8a00; /* orange */
+  --brand-2: #ff5e62; /* coral */
+  --accent: #d0b200; /* gold */
+  --bg-soft: linear-gradient(90deg,#fff8e1,#fff);
+}
+
+@keyframes fadeInUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.menu-item-card{animation:fadeInUp .6s ease both}
+.menu-item-card .menu-item-image{transition:transform .28s ease,filter .28s ease}
+.menu-item-card:hover .menu-item-image{transform:scale(1.06);filter:brightness(.96)}
+
+.custom-button{background:linear-gradient(90deg,var(--brand-1),var(--brand-2));box-shadow:0 10px 30px rgba(255,94,98,0.12)}
+.custom-outline-button{border-color:var(--accent);color:var(--accent)}
+
+/* subtle parallax banner */
+.banner-section-bg-container{background-attachment:fixed}
+
+/* Improve modal visuals */
+.modal-content{box-shadow:0 30px 60px rgba(0,0,0,0.18)}
+
+/* small helpers */
+.glow{transition:transform .2s ease,box-shadow .2s ease}
+.glow:hover{transform:scale(1.03);box-shadow:0 20px 40px rgba(0,0,0,0.12)}
+
+/* responsive tweaks for menu images */
+@media (max-width:480px){
+  .menu-item-image{height:140px}
+}

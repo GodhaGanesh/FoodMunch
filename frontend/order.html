@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Order Confirmed</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .delivery-card { max-width:700px; margin:40px auto; background:white; padding:24px; border-radius:12px; box-shadow:0 8px 30px rgba(0,0,0,0.12); }
+        .eta { font-size:18px; color:#444; }
+        .order-id { color:#d0b200; font-weight:700; }
+        .track-btn { background:#d0b200; color:white; padding:10px 16px; border:none; border-radius:8px; text-decoration:none; }
+    </style>
+</head>
+<body>
+
+<div class="delivery-card">
+    <h1>🎉 Order Confirmed</h1>
+    <p class="eta">Thanks! Your food is being prepared and will be on its way shortly.</p>
+
+    <p>Order ID: <span id="orderId" class="order-id">#-</span></p>
+
+    <p><strong>Estimated delivery:</strong> <span id="eta">30-40 minutes</span></p>
+
+    <img src="https://images.unsplash.com/photo-1513105737059-ff7f6a1e4b0b?w=1000&q=60" alt="delivery" style="width:100%;border-radius:8px;margin-top:12px;"/>
+
+    <div style="margin-top:18px;text-align:center;">
+        <a id="trackBtn" class="track-btn" href="#">Track Order</a>
+    </div>
+
+    <p style="color:#666;margin-top:12px;">A confirmation email has been sent to your inbox. If you don't see it, check spam.</p>
+
+    <div style="text-align:center;margin-top:16px;">
+        <a href="menu.html" class="btn">Order More Food</a>
+    </div>
+</div>
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get('orderId');
+    if (id) document.getElementById('orderId').innerText = '#' + id;
+    // simple tracking link — replace with real tracking when backend available
+    document.getElementById('trackBtn').href = 'https://www.google.com/search?q=order+' + (id || '');
+</script>
+
+</body>
+</html>

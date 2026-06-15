@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+<h2>Food Login</h2>
+
+<input type="email" id="email" placeholder="Email">
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="registerUser()">Register</button>
+<button onclick="loginUser()">Login</button>
+</div>
+
+<script>
+async function registerUser() {
+    const email = emailInput();
+    const password = passInput();
+
+    const res = await fetch("http://localhost:5000/register", {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify({email,password})
+    });
+
+    alert(await res.text());
+}
+
+async function loginUser() {
+    const email = emailInput();
+    const password = passInput();
+
+    const res = await fetch("http://localhost:5000/login", {
+        method: "POST",
+        headers: {"Content-Type":"application/json"},
+        body: JSON.stringify({email,password})
+    });
+
+    const data = await res.text();
+
+    if (data === "Login successful") {
+        localStorage.setItem("userEmail", email);
+        window.location.href = "index.html";
+    } else {
+        alert(data);
+    }
+}
+
+function emailInput() {
+    return document.getElementById("email").value;
+}
+function passInput() {
+    return document.getElementById("password").value;
+}
+</script>
+
+</body>
+</html>
